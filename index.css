@@ -1,0 +1,133 @@
+.circle {
+    background-color: #000000;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 5px solid #000000;
+    position: fixed;
+}
+
+h1{
+    padding-left: 45%;
+    padding-right: 45%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    text-justify: auto;
+    display: flex;
+    align-items: center;
+    background-image: url("Logo.png");
+    background-image: url("Logo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60% auto;
+    max-width: 60vw;
+    margin: 0 auto;
+}
+
+#titulo{
+    transform: rotate(-45deg);
+    transform-origin: center;
+    position:relative;
+    text-align: center;
+    padding: 20px;
+    color: #e1ff00;
+    background-color: #1eff00;
+}
+
+#titulo:hover{
+    transform: scaleX(10.5);
+}
+
+#false{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+
+#icon{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 25px;
+}
+
+/* Barra de pesquisa vertical */
+#searchBar {
+    position: fixed;
+    top: -100%;
+    right: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #6f0000;
+    border-left: 3px solid #000;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: top 0.5s ease;
+    z-index: 999;
+}
+
+/* Input dentro da barra */
+#searchBar input {
+    flex: 1;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.popup {
+    position: absolute;
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    z-index: 9999;
+    font-family: Arial, sans-serif;
+}
+  
+.popup .fechar {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+}
+  
+.popup .titulo {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+  
+.popup .texto {
+    font-size: 14px;
+}
+
+.marquee {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background-color: #ff00dd;
+    color: #1eff00;
+    z-index: 0;
+}
+  
+.marquee span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 10s linear infinite;
+    font-size: 160px;
+    font-weight: bold;
+  }
+  
+@keyframes scroll {
+    from { transform: translateX(0%); }
+    to { transform: translateX(-100%); }
+}
